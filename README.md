@@ -1,4 +1,17 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-supplier-docs">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # data-supplier-docs
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-supplier-docs), образовательного проекта.
 
 Данные здесь синтетические. Бренды, модели, цены и контакты выдуманы, домены взяты из зарезервированных под примеры (`example.com`, `example.ru`), совпадения с настоящими компаниями и товарами случайны.
 
@@ -82,9 +95,3 @@ make test
 Сверяет состав стартового набора, считает файлы большого, сверяет сетку «5 паспортов, 3 спецификации, 2 предложения» по каждой категории и проверяет текстовый слой у всех pdf большого набора. Нужна, когда наборы правят, потому что документ, пересохранённый без текстового слоя, снаружи выглядит целым. Нужен `pdftotext` из poppler-utils.
 
 Стартовый набор побайтово совпадает с фикстурами проекта, по которым идёт автопроверка. Правка файла в корне без той же правки в проекте краснит проверку у каждого студента.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-supplier-docs)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/pages/about?utm_source=github&utm_medium=link&utm_campaign=data-supplier-docs).
